@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Destinasi - ExploreID</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="index.html" class="brand">
+          <img src="img/logo.png" alt="Logo ExploreID" class="brand-logo" />
+          <span>ExploreID</span>
+        </a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="destinasi.html" class="active">Destinasi</a></li>
+            <li><a href="kontak.html">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+
+    <main class="container">
+    
+      <section class="hero-wrapper">
+        <div class="hero-banner hero-destinasi">
+          <div class="hero-box">
+            <h1>Temukan Destinasi Wisata Indonesia</h1>
+            <p>
+              Jelajahi berbagai tempat wisata menakjubkan di Indonesia dan temukan destinasi terbaik untuk perjalananmu.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <div class="section-header">
+          <h2>Destinasi Populer</h2>
+        </div>
+
+        <div class="grid-2">
+        
+          <article class="dest-card">
+            <div class="dest-content">
+              <div>
+                <h3>Pantai Kelingking</h3>
+                <p class="dest-loc">📍 Nusa Penida, Bali</p>
+                <p class="dest-desc">
+                  Pantai dengan pemandangan tebing ikonik yang memukau.
+                </p>
+              </div>
+              <div>
+                <button type="button" class="btn-primary btn-sm" onclick="bukaDetail('kelingking')">
+                  Lihat Detail &rarr;
+                </button>
+              </div>
+            </div>
+            <img
+              src="img/kelinking.jpg"
+              alt="Pantai Kelingking"
+              class="dest-img"
+            />
+          </article>
+
+        
+          <article class="dest-card">
+            <div class="dest-content">
+              <div>
+                <h3>Gunung Prau</h3>
+                <p class="dest-loc">📍 Dieng, Wonosobo, Jawa Tengah</p>
+                <p class="dest-desc">
+                  Nikmati pemandangan sunrise terbaik dan hamparan awan indah dari puncak Gunung Prau.
+                </p>
+              </div>
+              <div>
+                <button type="button" class="btn-primary btn-sm" onclick="bukaDetail('prau')">
+                  Lihat Detail &rarr;
+                </button>
+              </div>
+            </div>
+            <img
+              src="img/prau.jpg"
+              alt="Gunung Prau"
+              class="dest-img"
+            />
+          </article>
+
+          
+          <article class="dest-card">
+            <div class="dest-content">
+              <div>
+                <h3>Kawah Ijen</h3>
+                <p class="dest-loc">📍 Banyuwangi, Jawa Timur</p>
+                <p class="dest-desc">
+                  Terkenal dengan fenomena blue fire yang langka dan danau kawah berwarna hijau toska yang memukau.
+                </p>
+              </div>
+              <div>
+                <button type="button" class="btn-primary btn-sm" onclick="bukaDetail('ijen')">
+                  Lihat Detail &rarr;
+                </button>
+              </div>
+            </div>
+            <img
+              src="img/ijen.jpg"
+              alt="Kawah Ijen"
+              class="dest-img"
+            />
+          </article>
+
+          <article class="dest-card">
+            <div class="dest-content">
+              <div>
+                <h3>Gunung Merbabu</h3>
+                <p class="dest-loc">📍 Boyolali, Jawa Tengah</p>
+                <p class="dest-desc">
+                  Nikmati keindahan padang sabana luas dan pemandangan pegunungan yang memukau dari Gunung Merbabu.
+                </p>
+              </div>
+              <div>
+                <button type="button" class="btn-primary btn-sm" onclick="bukaDetail('merbabu')">
+                  Lihat Detail &rarr;
+                </button>
+              </div>
+            </div>
+            <img
+              src="img/merbabu.jpg"
+              alt="Gunung Merbabu"
+              class="dest-img"
+            />
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="brand">
+              <img src="img/logo.png" alt="Logo ExploreID" class="brand-logo" />
+              <span>ExploreID</span>
+            </div>
+            <p>Setiap Perjalanan Punya Cerita</p>
+          </div>
+          <div class="footer-menu">
+            <h4>Menu</h4>
+            <ul>
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="destinasi.html">Destinasi</a></li>
+              <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          &copy; 2025 ExploreID. Semua Hak Dilindungi.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <div id="detailModal" class="modal-overlay" onclick="tutupModalLuar(event)">
+    <div class="modal-box">
+      <button type="button" class="modal-close" onclick="tutupDetail()">&times;</button>
+      <img id="modalImg" src="" alt="Foto Wisata" class="modal-img" />
+      <div class="modal-body">
+        <h3 id="modalTitle">Nama Wisata</h3>
+        <p id="modalLoc" class="dest-loc">📍 Lokasi</p>
+        <p id="modalDesc" class="modal-desc">Deskripsi wisata...</p>
+
+        <div class="modal-info-grid">
+          <div class="modal-info-item">
+            <span>🎟️ Tiket Masuk</span>
+            <strong id="modalTiket">-</strong>
+          </div>
+          <div class="modal-info-item">
+            <span>🕒 Jam Operasional</span>
+            <strong id="modalJam">-</strong>
+          </div>
+          <div class="modal-info-item">
+            <span>✨ Fasilitas</span>
+            <strong id="modalFasilitas">-</strong>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <a href="kontak.html" class="btn-primary btn-sm">Tanya Paket Wisata</a>
+          <button type="button" class="btn-secondary btn-sm" onclick="tutupDetail()">Tutup</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+       const dataWisata = {
+      kelingking: {
+        judul: "Pantai Kelingking",
+        lokasi: "📍 Nusa Penida, Klungkung, Bali",
+        gambar: "img/kelinking.jpg",
+        deskripsi: "Pantai Kelingking terkenal dengan formasi tebing karang raksasa setinggi ±180 meter yang menyerupai jari kelingking atau kepala T-Rex. Dari atas tebing, wisatawan dapat menikmati panorama laut biru toska serta hamparan pasir putih bersih di bawahnya.",
+        tiket: "Rp 25.000 / orang",
+        jam: "06.00 - 18.00 WITA",
+        fasilitas: "Area Parkir, Warung Makan, Spot Foto"
+      },
+      prau: {
+        judul: "Gunung Prau",
+        lokasi: "📍 Dataran Tinggi Dieng, Wonosobo, Jawa Tengah",
+        gambar: "img/prau.jpg",
+        deskripsi: "Dengan ketinggian 2.590 mdpl, Gunung Prau menjadi destinasi favorit pendaki pemula. Puncaknya menawarkan Golden Sunrise terbaik dengan latar deretan Gunung Sindoro, Sumbing, Merbabu, dan Merapi di atas lautan awan.",
+        tiket: "Rp 30.000 - Rp 35.000 / orang",
+        jam: "24 Jam (Registrasi Basecamp)",
+        fasilitas: "Basecamp, Area Camping, Penyewaan Alat"
+      },
+      ijen: {
+        judul: "Kawah Ijen",
+        lokasi: "📍 Perbatasan Banyuwangi & Bondowoso, Jawa Timur",
+        gambar: "img/ijen.jpg",
+        deskripsi: "Kawah Ijen memiliki danau kawah asam terbesar di dunia yang berwarna hijau toska memukau. Tempat ini juga merupakan satu dari dua lokasi di dunia tempat munculnya fenomena api biru alami (Blue Fire) pada dini hari.",
+        tiket: "Rp 20.000 (Weekday) / Rp 30.000 (Weekend)",
+        jam: "02.00 - 12.00 WIB",
+        fasilitas: "Pos Paltuding, Pemandu Lokal, Masker Gas"
+      },
+      merbabu: {
+        judul: "Gunung Merbabu",
+        lokasi: "📍 Boyolali, Magelang, & Semarang, Jawa Tengah",
+        gambar: "img/merbabu.jpg",
+        deskripsi: "Gunung Merbabu (3.145 mdpl) dikenal dengan padang sabana luas yang membentang hijau di jalur Selo dan Suwanting. Pendaki dapat menikmati pemandangan gagahnya Gunung Merapi tepat di hadapan mata.",
+        tiket: "Rp 40.000 - Rp 55.000 (Booking Online)",
+        jam: "24 Jam (Sesuai Kuota Booking)",
+        fasilitas: "Basecamp Resmi, Pos Pendakian, Sabana Camp"
+      }
+    };
+
+
+    function bukaDetail(id) {
+      const wisata = dataWisata[id];
+      document.getElementById("modalTitle").textContent = wisata.judul;
+      document.getElementById("modalLoc").textContent = wisata.lokasi;
+      document.getElementById("modalImg").src = wisata.gambar;
+      document.getElementById("modalDesc").textContent = wisata.deskripsi;
+      document.getElementById("modalTiket").textContent = wisata.tiket;
+      document.getElementById("modalJam").textContent = wisata.jam;
+      document.getElementById("modalFasilitas").textContent = wisata.fasilitas;
+
+      document.getElementById("detailModal").style.display = "flex";
+    }
+
+    function tutupDetail() {
+      document.getElementById("detailModal").style.display = "none";
+    }
+
+    function tutupModalLuar(event) {
+      if (event.target.id === "detailModal") {
+        tutupDetail();
+      }
+    }
+  </script>
+</body>
+</html>
