@@ -27,7 +27,7 @@ ExploreID/
 1. *Clone* atau unduh repository ini:
 2. 
    ```bash
-   git clone https://github.com
+   git clone https://github.com/faizfadilmualif/ExploreID.git
    ```
 3. Buka folder proyek dan jalankan file `index.html` langsung menggunakan browser (Chrome, Edge, atau Firefox).
 
