@@ -7,7 +7,7 @@
 - **Kelas:** XI RPL — SMKN 6 Surakarta
 - **Judul Website:** Explore ID
 - **Link GitHub Pages:** --
-- **Link File Figma:** --
+- **Link File Figma:** [--](https://www.figma.com/design/npr13gpeAq4OW2SrJFUZhb/ExploreID?node-id=0-1&t=ayTjvL1YBVT2a8MZ-1)
 
 ## Fitur Utama
 - **Beranda (`index.html`)**: Tampilan halaman utama website pariwisata.
