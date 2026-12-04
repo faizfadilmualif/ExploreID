@@ -1,4 +1,73 @@
-<div class="social-box">
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kontak - ExploreID</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="page-wrapper">
+
+    <header class="navbar">
+      <div class="container nav-content">
+        <a href="index.html" class="brand">
+          <img src="img/logo.png" alt="Logo ExploreID" class="brand-logo" />
+          <span>ExploreID</span>
+        </a>
+        <nav>
+          <ul class="nav-links">
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="destinasi.html">Destinasi</a></li>
+            <li><a href="kontak.html" class="active">Kontak</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+
+      <section class="hero-wrapper">
+        <div class="hero-banner hero-kontak">
+          <div class="hero-box">
+            <h1>Hubungi Kami</h1>
+            <p>
+              Kami siap membantu perjalananmu menjelajahi keindahan Indonesia.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="grid-2 contact-section">
+        <div>
+          <h2>Informasi Kontak</h2>
+          <p class="contact-subtitle">Hubungi kami melalui berbagai cara berikut:</p>
+
+          <div class="contact-item">
+            <img src="img/telpon-removebg-preview.png" alt="Ikon Telepon" class="brand-logo" />
+            <div>
+              <h4>Telepon</h4>
+              <p>Hubungi kami untuk informasi perjalanan<br />+62 812 3456 7890</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <img src="img/PESAN.png" alt="Ikon Email" class="brand-logo" />
+            <div>
+              <h4>Email</h4>
+              <p>Kirim pertanyaan atau saran melalui email<br />info@exploreid.com</p>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <img src="img/maps.png" alt="Ikon Alamat" class="brand-logo" />
+            <div>
+              <h4>Alamat</h4>
+              <p>Jl. Merdeka No. 123<br />Surakarta, Jawa Tengah</p>
+            </div>
+          </div>
+
+          <div class="social-box">
             <h3>Ikuti Kami</h3>
             <a href="https://www.tiktok.com/@exploreid" target="_blank" rel="noopener noreferrer" class="social-row">
               <img src="img/tiktok.png" alt="TikTok ExploreID" class="brand-logo" />
@@ -13,3 +82,88 @@
               <strong>@exploreid</strong>
             </a>
           </div>
+        </div>
+
+        <div>
+          <h2>Kirim Pesan</h2>
+          <p class="contact-subtitle">Punya pertanyaan atau saran? Tulis pesanmu di sini!</p>
+
+          <form id="formKontak" class="contact-form">
+            <div class="form-group">
+              <input type="text" id="inputNama" name="nama" placeholder="Nama :" required />
+            </div>
+            <div class="form-group">
+              <input type="email" id="inputEmail" name="email" placeholder="Email :" required />
+            </div>
+            <div class="form-group">
+              <textarea id="inputPesan" name="pesan" placeholder="Pesan :" required></textarea>
+            </div>
+            <div class="form-submit">
+              <button type="submit" class="btn-primary">Kirim Pesan</button>
+            </div>
+          </form>
+
+          <div id="thankYouBox" class="thankyou-card" style="display: none;">
+            <div class="thankyou-icon">✓</div>
+            <h3>Terima Kasih, <span id="senderName"></span>!</h3>
+            <p>
+              Pesanmu telah berhasil terkirim ke tim <strong>ExploreID</strong>. Kami akan segera membalasnya melalui email.
+            </p>
+            <button type="button" id="btnKirimLagi" class="btn-primary btn-sm">
+              Kirim Pesan Lagi
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="brand">
+              <img src="img/logo.png" alt="Logo ExploreID" class="brand-logo" />
+              <span>ExploreID</span>
+            </div>
+            <p>Setiap Perjalanan Punya Cerita</p>
+          </div>
+          <div class="footer-menu">
+            <h4>Menu</h4>
+            <ul>
+              <li><a href="index.html">Beranda</a></li>
+              <li><a href="destinasi.html">Destinasi</a></li>
+              <li><a href="kontak.html">Kontak</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          &copy; 2025 ExploreID. Semua Hak Dilindungi.
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const formKontak = document.getElementById('formKontak');
+    const thankYouBox = document.getElementById('thankYouBox');
+    const senderName = document.getElementById('senderName');
+    const btnKirimLagi = document.getElementById('btnKirimLagi');
+
+    formKontak.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const nama = document.getElementById('inputNama').value;
+      senderName.textContent = nama;
+
+      formKontak.style.display = 'none';
+      thankYouBox.style.display = 'block';
+    });
+
+    btnKirimLagi.addEventListener('click', function() {
+      formKontak.reset();
+      thankYouBox.style.display = 'none';
+      formKontak.style.display = 'block';
+    });
+  </script>
+</body>
+</html>
